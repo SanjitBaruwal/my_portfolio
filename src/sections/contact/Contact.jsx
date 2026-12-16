@@ -47,7 +47,7 @@ const Contact = () => {
             <HiOutlineMail className="contact__option_icon" />
             <h4>Email</h4>
             <h6>baruwalsanjit@gmail.com</h6>
-            <a href="mailto:baruwalsanjit@gmai.com" target="_blank rel="noreferrer">
+            <a href="mailto:baruwalsanjit@gmail.com" rel="noreferrer">
               Send a message
             </a>
           </article>
@@ -55,7 +55,7 @@ const Contact = () => {
             <RiMessengerFill className="contact__option_icon" />
             <h4>Messenger</h4>
             <h6>Baruwal Sanjit</h6>
-            <a href="https://m.me/sanjit.baruwal.1" target="_blank rel="noreferrer">
+            <a href="https://m.me/sanjit.baruwal.1" target="_blank" rel="noreferrer">
               Send a message
             </a>
           </article>
@@ -63,7 +63,7 @@ const Contact = () => {
             <BsWhatsapp className="contact__option_icon" />
             <h4>Whatsapp</h4>
             <h6>+977-9861716971</h6>
-            <a href="https://wa.me/9779861716971" target="_blank rel="noreferrer">
+            <a href="https://wa.me/9779861716971" target="_blank" rel="noreferrer">
               Send a message
             </a>
           </article>
