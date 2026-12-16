@@ -15,13 +15,13 @@ const data = [
     image: img6,
     title: "Library Management System",
     github: "https://github.com/SanjitBaruwal/Library-Management-System",
-    demo: "https://library-management-system-beta-ten.vercel.app",
+    demo: "https://lms-tinyseeds.vercel.app",
   },
   {
     id: 2,
     image: img9,
     title: "School Web",
-    github: "#",
+    github: "https://github.com/SanjitBaruwal/sms",
     demo: "https://rbssnuwakot.edu.np",
   },
   {
